@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: json11
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json11/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_json11
+    libfuzzer: true
+    timeout: 5

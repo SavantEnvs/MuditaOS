@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: urc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/urc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_urc
+    libfuzzer: true
+    timeout: 5

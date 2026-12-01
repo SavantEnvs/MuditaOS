@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: pdu
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pdu/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_pdu
+    libfuzzer: true
+    timeout: 5

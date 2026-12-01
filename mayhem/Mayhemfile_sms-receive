@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: sms-receive
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sms-receive/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_sms_receive
+    libfuzzer: true
+    timeout: 5

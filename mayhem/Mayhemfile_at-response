@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: at-response
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/at-response/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_at_response
+    libfuzzer: true
+    timeout: 5

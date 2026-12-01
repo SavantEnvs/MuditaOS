@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: cellular-mux-frame
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cellular-mux-frame/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_cellular_mux_frame
+    libfuzzer: true
+    timeout: 5

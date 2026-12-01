@@ -1,0 +1,9 @@
+project: savantenvs/MuditaOS
+target: utf8
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/utf8/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_utf8
+    libfuzzer: true
+    timeout: 5
